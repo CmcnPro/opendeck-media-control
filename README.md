@@ -17,7 +17,13 @@ A Windows media control plugin for [OpenDeck](https://github.com/nekename/OpenDe
 - .NET 10 Windows Desktop Runtime x64 for the framework-dependent build below.
 - .NET 10 SDK to build from source; Node.js is needed only for the protocol test.
 
-## Build and install
+## Download and install
+
+1. Download `media-win-x64.zip` from [GitHub Releases](https://github.com/CmcnPro/opendeck-media-control/releases). The Windows x64 build is self-contained and does not require a separate .NET installation.
+2. Completely exit OpenDeck, including the system tray. Extract the archive and copy the enclosed `com.local.mediacontrol.sdPlugin` folder into `%APPDATA%\opendeck\plugins\`. For updates, back up any files you want to keep in the old plugin folder, then replace it with the extracted folder.
+3. Restart OpenDeck and add the desired action to a key. Existing key settings are stored by OpenDeck, not in the plugin folder.
+
+## Build and install from source
 
 Run these commands in this plugin's directory in PowerShell:
 
@@ -65,6 +71,10 @@ node .\tests\protocol.cjs
 ```
 
 The automated tests cover dispatch of all seven actions, seek boundaries, registration, and failure alerts; they do not control a real player. Test player compatibility and device behavior manually. Exceptions are written to `plugin.log` in the plugin directory.
+
+## Publishing a release
+
+Push a version tag (for example, `git tag v1.2.0` followed by `git push origin v1.2.0`) to build a self-contained Windows x64 ZIP and publish it as a GitHub Release. Tags containing `-` are marked as prereleases. Update the manifest version before tagging.
 
 ## License
 

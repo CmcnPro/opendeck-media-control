@@ -11,6 +11,12 @@ Windows 媒体控制插件，提供七个独立按键：播放、暂停、停止
 - 控制 Windows 当前媒体会话，无需在插件中指定播放器。
 - 跟随 OpenDeck 的 English 或简体中文语言设置。
 
+## 下载与安装
+
+1. 从 [GitHub Releases](https://github.com/CmcnPro/opendeck-media-control/releases) 下载 `media-win-x64.zip`。Windows x64 版本为自包含构建，无需另行安装 .NET。
+2. 完全退出 OpenDeck（包括系统托盘），解压后将其中的 `com.local.mediacontrol.sdPlugin` 文件夹复制到 `%APPDATA%\opendeck\plugins\`。更新时先备份旧插件目录中需要保留的文件，再用解压出的文件夹替换旧目录。
+3. 重新启动 OpenDeck，将需要的动作添加到按键。按键设置由 OpenDeck 保存，不在插件目录中。
+
 ## 安装与使用
 
 先在本目录按下方命令发布插件，再运行 `powershell -ExecutionPolicy Bypass -File .\install.ps1`，将插件复制到 `%APPDATA%\opendeck\plugins\com.local.mediacontrol.sdPlugin`。然后完全退出 OpenDeck（含托盘），重新打开，在「Media Control」分类中把需要的动作拖到设备上。安装脚本不会覆盖已安装的插件；更新时请重新发布，完全退出 OpenDeck，备份并移除旧插件目录，再运行安装脚本。删除前请备份需要保留的日志等文件。
@@ -51,6 +57,10 @@ node .\tests\protocol.cjs
 ```
 
 自动测试覆盖七个动作的分发、跳转边界、注册与失败提示；不会操作实际播放器。实际兼容性需要在播放器及 M18 上测试。异常写入插件目录的 `plugin.log`。
+
+## 发布新版本
+
+推送版本标签（例如依次执行 `git tag v1.2.0` 和 `git push origin v1.2.0`）后，GitHub Actions 会构建自包含的 Windows x64 ZIP 并发布 GitHub Release。包含 `-` 的标签会标记为预发布。打标签前请更新 manifest 版本号。
 
 ## 许可证
 
