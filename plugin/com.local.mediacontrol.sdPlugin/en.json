@@ -1,0 +1,25 @@
+{
+  "Name": "Media Control",
+  "Description": "Control the current Windows media session.",
+  "com.local.mediacontrol.play": {
+    "Name": "Play"
+  },
+  "com.local.mediacontrol.pause": {
+    "Name": "Pause"
+  },
+  "com.local.mediacontrol.stop": {
+    "Name": "Stop"
+  },
+  "com.local.mediacontrol.forward": {
+    "Name": "Forward 10 Seconds"
+  },
+  "com.local.mediacontrol.rewind": {
+    "Name": "Rewind 10 Seconds"
+  },
+  "com.local.mediacontrol.previous": {
+    "Name": "Previous Track"
+  },
+  "com.local.mediacontrol.next": {
+    "Name": "Next Track"
+  }
+}

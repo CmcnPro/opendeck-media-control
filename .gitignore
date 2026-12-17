@@ -1,0 +1,16 @@
+# .NET build output and local IDE settings
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Published binaries (regenerate with dotnet publish)
+/plugin/com.local.mediacontrol.sdPlugin/*.exe
+/plugin/com.local.mediacontrol.sdPlugin/*.dll
+/plugin/com.local.mediacontrol.sdPlugin/*.pdb
+/plugin/com.local.mediacontrol.sdPlugin/*.deps.json
+/plugin/com.local.mediacontrol.sdPlugin/*.runtimeconfig.json
+
+# Runtime logs
+*.log

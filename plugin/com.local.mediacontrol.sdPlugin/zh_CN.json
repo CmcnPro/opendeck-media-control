@@ -1,0 +1,25 @@
+{
+  "Name": "媒体控制",
+  "Description": "控制 Windows 当前媒体会话",
+  "com.local.mediacontrol.play": {
+    "Name": "播放"
+  },
+  "com.local.mediacontrol.pause": {
+    "Name": "暂停"
+  },
+  "com.local.mediacontrol.stop": {
+    "Name": "停止"
+  },
+  "com.local.mediacontrol.forward": {
+    "Name": "快进 10 秒"
+  },
+  "com.local.mediacontrol.rewind": {
+    "Name": "快退 10 秒"
+  },
+  "com.local.mediacontrol.previous": {
+    "Name": "上一集"
+  },
+  "com.local.mediacontrol.next": {
+    "Name": "下一集"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "Name": "Media Control",
+  "Description": "Control the current Windows media session.",
+  "Author": "Local",
+  "Version": "1.0.0",
+  "PluginUUID": "com.local.mediacontrol",
+  "CodePaths": {
+    "x86_64-pc-windows-msvc": "MediaControl.exe"
+  },
+  "CodePathWin": "MediaControl.exe",
+  "Icon": "icons/play",
+  "Category": "Media Control",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10.0.19041"
+    }
+  ],
+  "Actions": [
+    {
+      "Name": "Play",
+      "UUID": "com.local.mediacontrol.play",
+      "Icon": "icons/play",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/play"
+        }
+      ]
+    },
+    {
+      "Name": "Pause",
+      "UUID": "com.local.mediacontrol.pause",
+      "Icon": "icons/pause",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/pause"
+        }
+      ]
+    },
+    {
+      "Name": "Stop",
+      "UUID": "com.local.mediacontrol.stop",
+      "Icon": "icons/stop",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/stop"
+        }
+      ]
+    },
+    {
+      "Name": "Forward 10 Seconds",
+      "UUID": "com.local.mediacontrol.forward",
+      "Icon": "icons/forward",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/forward"
+        }
+      ]
+    },
+    {
+      "Name": "Rewind 10 Seconds",
+      "UUID": "com.local.mediacontrol.rewind",
+      "Icon": "icons/rewind",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/rewind"
+        }
+      ]
+    },
+    {
+      "Name": "Previous Track",
+      "UUID": "com.local.mediacontrol.previous",
+      "Icon": "icons/previous",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/previous"
+        }
+      ]
+    },
+    {
+      "Name": "Next Track",
+      "UUID": "com.local.mediacontrol.next",
+      "Icon": "icons/next",
+      "Controllers": [
+        "Keypad"
+      ],
+      "States": [
+        {
+          "Image": "icons/next"
+        }
+      ]
+    }
+  ]
+}
