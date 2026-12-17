@@ -51,3 +51,7 @@ node .\tests\protocol.cjs
 ```
 
 自动测试覆盖七个动作的分发、跳转边界、注册与失败提示；不会操作实际播放器。实际兼容性需要在播放器及 M18 上测试。异常写入插件目录的 `plugin.log`。
+
+## 许可证
+
+本项目采用 [GNU Affero General Public License v3.0 only](LICENSE)（AGPL-3.0-only）许可证。

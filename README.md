@@ -65,3 +65,7 @@ node .\tests\protocol.cjs
 ```
 
 The automated tests cover dispatch of all seven actions, seek boundaries, registration, and failure alerts; they do not control a real player. Test player compatibility and device behavior manually. Exceptions are written to `plugin.log` in the plugin directory.
+
+## License
+
+This project is licensed under the [GNU Affero General Public License v3.0 only](LICENSE) (AGPL-3.0-only).
